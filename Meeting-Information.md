@@ -9,3 +9,5 @@ In 2024 the bi-weekly meetings are during the **odd week numbers (1, 3, 5, etc..
 You can join the meeting using zoom: https://zoom.us/j/99751084865?pwd=TW1rU0FDVTBqUlhnWnY2NERkd1diZz09
 
 Meeting notes are live-edited in HackMD during the meeting, and will be archived in the Wiki here after the call.
+
+To view meeting notes from before December 21st 2023, you can still access the meeting notes archive from the HyperLedger Foundation Wiki: https://wiki.hyperledger.org/display/ARIES/Framework+JS+Meetings
