@@ -1,10 +1,10 @@
-# <DATE> Agent Framework JavaScript Meeting Notes
+# \<DATE\> Agent Framework JavaScript Meeting Notes
     
 Link to meeting recording: <LINK>
     
 ## Attendees
     
-- <Name> - <Company> (<Email>)
+- \<Name\> - \<Company\> (\<Email\>)
     
 ## Resources
     
