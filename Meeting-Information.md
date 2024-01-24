@@ -6,7 +6,7 @@ The meeting takes place **bi-weekly on Thursday, 6AM Pacific Time - Los Angeles*
 
 In 2024 the bi-weekly meetings are during the **odd week numbers (1, 3, 5, etc..)**
 
-You can join the meeting using zoom: https://zoom.us/j/99751084865?pwd=TW1rU0FDVTBqUlhnWnY2NERkd1diZz09
+You can join the meeting using zoom: https://zoom-lfx.platform.linuxfoundation.org/meeting/99786185750?password=fed4d0cd-25d3-4f6b-9624-ee3bccac1aa6
 
 Meeting notes are live-edited in HackMD during the meeting, and will be archived in the Wiki here after the call.
 
