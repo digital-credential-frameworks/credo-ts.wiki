@@ -1,4 +1,4 @@
-# \<DATE\> Agent Framework JavaScript Meeting Notes
+# \<DATE\> Credo Contributors Meeting Notes
     
 Link to meeting recording: <LINK>
     
@@ -8,11 +8,11 @@ Link to meeting recording: <LINK>
     
 ## Resources
     
-- Open Wallet Foundation Discord: https://discord.gg/openwalletfoundation (#agent-framework-js)
+- Open Wallet Foundation Discord: https://discord.gg/openwalletfoundation (#credo)
 - Agent JavaScript Docs: https://aries.js.org/
 - Repositories:
-    - Agent Framework JavaScript: https://github.com/openwallet-foundation/agent-framework-javascript
-    - Agent Framework JavaScript Extension: https://github.com/openwallet-foundation/agent-framework-javascript-ext
+    - Credo: https://github.com/openwallet-foundation/credo-ts
+    - Credo Extensions: https://github.com/openwallet-foundation/credo-ts-ext
     - Aries Mobile Agent React Native: https://github.com/hyperledger/aries-mobile-agent-react-native
     
 ## Status Updates
