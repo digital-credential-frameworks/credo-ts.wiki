@@ -1,4 +1,4 @@
-# 18-01-2024 - Credo Meeting Notes
+# 2024‐01‐18  - Credo Meeting Notes
     
 Link to meeting recording: <LINK>
     
