@@ -9,15 +9,15 @@ Link to meeting recording: <LINK>
 ## Resources
     
 - Open Wallet Foundation Discord: https://discord.gg/openwalletfoundation (#credo)
-- Agent JavaScript Docs: https://aries.js.org/
+- Credo Docs: https://credo.js.org/
 - Repositories:
     - Credo: https://github.com/openwallet-foundation/credo-ts
     - Credo Extensions: https://github.com/openwallet-foundation/credo-ts-ext
-    - Aries Mobile Agent React Native: https://github.com/hyperledger/aries-mobile-agent-react-native
+    - Bifold Wallet: https://github.com/openwallet-foundation/bifold-wallet
     
 ## Status Updates
     
-- Aries Bifold
+- Bifold Wallet
 - Aries WG
     
 ## Agenda
