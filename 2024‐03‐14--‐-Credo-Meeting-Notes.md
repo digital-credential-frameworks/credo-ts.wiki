@@ -6,7 +6,7 @@
     
 ## Resources
     
-- Open Wallet Foundation Discord: https://discord.gg/openwalletfoundation(#credo)
+- Open Wallet Foundation Discord: [https://discord.gg/openwalletfoundation](#credo)
 - Credo-ts Docs: https://credo.js.org/
 - Repositories:
     - credo-ts: https://github.com/openwallet-foundation/credo-ts
